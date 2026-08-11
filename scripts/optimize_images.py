@@ -3,8 +3,8 @@ from PIL import Image
 
 SOURCE_DIR = Path(__file__).resolve().parents[2] / "Dog Lovers Publi"
 DEST_DIR = Path(__file__).resolve().parents[1] / "assets"
-MAX_WIDTH = 1600
-JPEG_QUALITY = 82
+MAX_WIDTH = 1000
+JPEG_QUALITY = 60
 
 FILES = {
     "Capa.png": "cover.jpg",
