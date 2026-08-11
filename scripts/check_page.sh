@@ -19,6 +19,9 @@ check() {
 check "hero video present" 'src="assets/hero-video.mp4"'
 check "hero headline present" '<h1>Dog Lovers Coloring Book</h1>'
 check "hero CTA button present" 'HOTMART_CHECKOUT_URL_HERE'
+check "gallery has all 7 samples" 'src="assets/sample-7.jpg"'
+check "benefits section present" '<h2>Why You'"'"'ll Love It</h2>'
+check "what's included section present" '<h2>What'"'"'s Included</h2>'
 
 if [ "$fail" -ne 0 ]; then
   echo "One or more structural checks FAILED."
