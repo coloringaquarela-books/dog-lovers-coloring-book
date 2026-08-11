@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# dog-lovers-coloring-book/scripts/check_page.sh
+# Structural smoke test for index.html: fails if a required element is missing.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+fail=0
+check() {
+  local description="$1"
+  local pattern="$2"
+  if grep -qF -- "$pattern" index.html; then
+    echo "PASS: $description"
+  else
+    echo "FAIL: $description (missing: $pattern)"
+    fail=1
+  fi
+}
+
+check "hero video present" 'src="assets/hero-video.mp4"'
+check "hero headline present" '<h1>Dog Lovers Coloring Book</h1>'
+check "hero CTA button present" 'HOTMART_CHECKOUT_URL_HERE'
+
+if [ "$fail" -ne 0 ]; then
+  echo "One or more structural checks FAILED."
+  exit 1
+fi
+echo "All structural checks passed."
