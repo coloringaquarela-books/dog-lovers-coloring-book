@@ -32,14 +32,14 @@ check_count() {
 
 check "hero video present" 'src="assets/hero-video.mp4"'
 check "hero headline present" '<h1>Dog Lovers Coloring Book</h1>'
-check "hero CTA button present" 'HOTMART_CHECKOUT_URL_HERE'
+check "HOTMART_CHECKOUT_URL_HERE marker present for future replacement" 'HOTMART_CHECKOUT_URL_HERE'
 check "gallery has all 7 samples" 'src="assets/sample-7.jpg"'
 check "benefits section present" '<h2>Why You'"'"'ll Love It</h2>'
 check "what's included section present" '<h2>What'"'"'s Included</h2>'
 check "price section shows \$9" '<p class="price">$9</p>'
 check "FAQ section present" '<h2>Frequently Asked Questions</h2>'
 check "footer support email present" 'mailto:coloringaquarela@gmail.com'
-check_count "two CTA buttons present" 'href="HOTMART_CHECKOUT_URL_HERE"' 2
+check_count "two CTA buttons present, wired to #pricing placeholder" '<a class="cta-button" href="#pricing">' 2
 
 if [ "$fail" -ne 0 ]; then
   echo "One or more structural checks FAILED."

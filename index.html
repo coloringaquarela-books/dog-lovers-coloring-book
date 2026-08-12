@@ -6,14 +6,26 @@
   <title>Dog Lovers Coloring Book — 50 Dog Illustrations to Color</title>
   <meta name="description" content="A printable PDF coloring book with 50 amazing dog illustrations. Instant download, print at home, only $9.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/cover.jpg">
+  <meta property="og:title" content="Dog Lovers Coloring Book — 50 Dog Illustrations to Color">
+  <meta property="og:description" content="A printable PDF coloring book with 50 amazing dog illustrations. Instant download, print at home, only $9.">
+  <meta property="og:image" content="assets/cover.jpg">
+  <meta property="og:url" content="https://coloringaquarela-books.github.io/dog-lovers-coloring-book/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <!--
     ACTION NEEDED: Replace every occurrence of HOTMART_CHECKOUT_URL_HERE
     in this file with your real Hotmart checkout link once your product
     is set up. Search for: HOTMART_CHECKOUT_URL_HERE
+    Both CTA hrefs currently point at "#pricing" as a working placeholder
+    (see per-button comments below) — once the real link is in place,
+    replace href="#pricing" with it and remove the "Checkout opening soon"
+    notes next to each button.
   -->
 
+  <main>
   <section id="hero" class="hero">
     <video
       class="hero-video"
@@ -23,13 +35,16 @@
       muted
       loop
       playsinline
+      controls
     >
       Your browser does not support the video tag.
     </video>
     <div class="hero-content">
       <h1>Dog Lovers Coloring Book</h1>
       <p class="hero-subhead">Immortalize your best friend. 50 amazing dog illustrations to color, frame, and keep forever.</p>
-      <a class="cta-button" href="HOTMART_CHECKOUT_URL_HERE">Get It Now — $9</a>
+      <!-- HOTMART_CHECKOUT_URL_HERE: replace href="#pricing" with the real Hotmart checkout link -->
+      <a class="cta-button" href="#pricing">Get It Now — $9</a>
+      <p class="cta-note">Checkout opening soon — thanks for your patience!</p>
       <p class="hero-microcopy">Instant PDF download &middot; Print at home</p>
     </div>
   </section>
@@ -37,13 +52,13 @@
   <section id="gallery" class="gallery">
     <h2>A Peek Inside</h2>
     <div class="gallery-grid">
-      <img src="assets/sample-1.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-2.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-3.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-4.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-5.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-6.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
-      <img src="assets/sample-7.jpg" alt="Sample colored illustration from Dog Lovers Coloring Book" loading="lazy">
+      <img src="assets/sample-1.jpg" alt="Colored sample illustration 1 from Dog Lovers Coloring Book" width="1000" height="1418" loading="lazy">
+      <img src="assets/sample-2.jpg" alt="Colored sample illustration 2 from Dog Lovers Coloring Book" width="1000" height="1418" loading="lazy">
+      <img src="assets/sample-3.jpg" alt="Colored sample illustration 3 from Dog Lovers Coloring Book" width="1000" height="1294" loading="lazy">
+      <img src="assets/sample-4.jpg" alt="Colored sample illustration 4 from Dog Lovers Coloring Book" width="1000" height="1418" loading="lazy">
+      <img src="assets/sample-5.jpg" alt="Colored sample illustration 5 from Dog Lovers Coloring Book" width="1000" height="1418" loading="lazy">
+      <img src="assets/sample-6.jpg" alt="Colored sample illustration 6 from Dog Lovers Coloring Book" width="1000" height="1294" loading="lazy">
+      <img src="assets/sample-7.jpg" alt="Colored sample illustration 7 from Dog Lovers Coloring Book" width="1000" height="1418" loading="lazy">
     </div>
   </section>
 
@@ -72,7 +87,9 @@
     <h2>Get Your Copy Today</h2>
     <p class="price">$9</p>
     <p class="price-microcopy">One-time payment &middot; Instant download</p>
-    <a class="cta-button" href="HOTMART_CHECKOUT_URL_HERE">Get It Now — $9</a>
+    <!-- HOTMART_CHECKOUT_URL_HERE: replace href="#pricing" with the real Hotmart checkout link -->
+    <a class="cta-button" href="#pricing">Get It Now — $9</a>
+    <p class="cta-note">Checkout opening soon — thanks for your patience!</p>
   </section>
 
   <section id="faq" class="faq">
@@ -103,6 +120,7 @@
       <p>No, this is a digital download only — no physical item is shipped.</p>
     </details>
   </section>
+  </main>
 
   <footer class="site-footer">
     <p>&copy; 2026 Dog Lovers Coloring Book. All rights reserved.</p>

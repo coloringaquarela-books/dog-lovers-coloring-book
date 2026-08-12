@@ -22,3 +22,7 @@ These steps can only be done by you directly (they require your identity/bank de
 ## 3. Order of operations
 
 Do them in this order: **Hotmart product → real checkout link live on the page → Facebook Page + Instagram Business account → first organic posts → paid ads.**
+
+## Before running paid ads
+
+`assets/hero-video.mp4` is currently ~3.1MB, which slows down mobile page loads. Before spending on ads, re-encode it to roughly 720p / ~1Mbps (e.g. with HandBrake or `ffmpeg`) to get it under ~1MB. This wasn't done as part of the page build since no video tooling was available in that environment.

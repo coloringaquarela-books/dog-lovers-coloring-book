@@ -24,7 +24,7 @@ with your real checkout link (there are 2 occurrences — one in the hero, one i
 
 All product images/video live in `assets/`. To replace one:
 1. Put the new file in `assets/`, using the same filename as the one it replaces (e.g. `cover.jpg`, `sample-3.jpg`, `hero-video.mp4`) — or update the matching `src="assets/..."` path in `index.html` if you use a new filename.
-2. If it's a new photo/illustration, keep it under ~300 KB (resize to max ~1600px wide, JPEG quality ~80) so the page stays fast — `scripts/optimize_images.py` shows the pattern used for the original assets.
+2. If it's a new photo/illustration, keep it under ~300 KB so the page stays fast. Run `python scripts/optimize_images.py` to see the exact current resize/quality settings used for the original assets (the `MAX_WIDTH` and `JPEG_QUALITY` constants at the top of that script) — check the script instead of relying on numbers here, since they may change over time.
 
 ## Deploy an update
 
