@@ -2,15 +2,15 @@
 
 These steps can only be done by you directly (they require your identity/bank details or your own social accounts).
 
-## 1. Hotmart: create your account and product
+## 1. Hotmart: create your account and product — ✅ done
+
+Checkout link `https://go.hotmart.com/W107125049H` is live on both CTA buttons.
 
 1. Go to https://hotmart.com and sign up as a seller (choose your country).
 2. Complete identity verification (required before you can receive payouts).
 3. In the Hotmart dashboard, click **Products → Add Product → E-book/Digital Product**.
 4. Upload the ebook PDF, set the title ("Dog Lovers Coloring Book"), set the price to **$9 USD**, and set the currency/market to reach English-speaking countries.
-5. Publish the product. Hotmart will give you a **checkout link** (looks like `https://pay.hotmart.com/XXXXXXXX`).
-6. Paste that link into `index.html`, replacing both occurrences of `HOTMART_CHECKOUT_URL_HERE` (see this project's README).
-7. Commit and push the change so the live page updates.
+5. Publish the product to get a checkout link, then update it on the page (see README's "Updating the Hotmart checkout link").
 
 ## 2. Facebook & Instagram: create your presence
 

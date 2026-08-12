@@ -10,15 +10,9 @@ python -m http.server 8765
 
 Then open http://localhost:8765/ in a browser.
 
-## Set the real Hotmart checkout link
+## Updating the Hotmart checkout link
 
-Once your Hotmart product exists and you have a checkout URL, open `index.html` and replace **every** occurrence of:
-
-```
-HOTMART_CHECKOUT_URL_HERE
-```
-
-with your real checkout link (there are 2 occurrences — one in the hero, one in the pricing section). Search for the exact string `HOTMART_CHECKOUT_URL_HERE` to find both.
+The live checkout link (`https://go.hotmart.com/W107125049H`) is wired into both CTA buttons in `index.html` (hero and pricing sections — search for `class="cta-button"` to find both). If the Hotmart product URL ever changes, replace both occurrences.
 
 ## Swap in different assets later
 

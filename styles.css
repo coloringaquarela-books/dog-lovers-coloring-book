@@ -44,17 +44,6 @@ img, video {
   background: var(--color-accent-dark);
 }
 
-.cta-note {
-  margin-top: 0.6rem;
-  font-size: 0.85rem;
-  font-weight: bold;
-  color: var(--color-accent);
-}
-
-.hero .cta-note {
-  color: #ffd98a;
-}
-
 .hero {
   position: relative;
   min-height: 100vh;
