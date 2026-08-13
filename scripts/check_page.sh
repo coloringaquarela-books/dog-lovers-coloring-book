@@ -38,7 +38,9 @@ check "what's included section present" '<h2>What'"'"'s Included</h2>'
 check "price section shows \$9" '<p class="price">$9</p>'
 check "FAQ section present" '<h2>Frequently Asked Questions</h2>'
 check "footer support email present" 'mailto:coloringaquarela@gmail.com'
-check_count "two CTA buttons present, wired to real Hotmart checkout link" '<a class="cta-button" href="https://go.hotmart.com/W107125049H">' 2
+check_count "two CTA buttons present, wired to real Hotmart checkout link" 'href="https://go.hotmart.com/W107125049H"' 2
+check "Meta Pixel base code present" "fbq('init', '937237816087199');"
+check_count "InitiateCheckout tracking wired to both CTA buttons" "fbq('track','InitiateCheckout');" 2
 
 if [ "$fail" -ne 0 ]; then
   echo "One or more structural checks FAILED."
